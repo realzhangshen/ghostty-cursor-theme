@@ -1,0 +1,36 @@
+# Cursor Light — A Ghostty theme inspired by Cursor IDE's visual style
+#
+# Warm, earthy, sophisticated, and minimalist.
+#
+# Installation:
+#   1. Copy this file to ~/.config/ghostty/themes/
+#   2. Add `theme = cursor-light` to ~/.config/ghostty/config
+#   3. Restart Ghostty
+
+# Core colors
+background = #f7f7f4
+foreground = #26251e
+cursor-color = #26251e
+cursor-text = #f7f7f4
+selection-background = #d4d2c8
+selection-foreground = #26251e
+
+# ANSI Normal (0-7)
+palette = 0=#3b3a33
+palette = 1=#b35147
+palette = 2=#5f8c4e
+palette = 3=#a6872f
+palette = 4=#4a73a6
+palette = 5=#946aa6
+palette = 6=#478a7b
+palette = 7=#d4d2cb
+
+# ANSI Bright (8-15)
+palette = 8=#6b6a62
+palette = 9=#c9605a
+palette = 10=#72a65d
+palette = 11=#c09b38
+palette = 12=#5a87bf
+palette = 13=#ab7ebf
+palette = 14=#569e8d
+palette = 15=#f0efeb
