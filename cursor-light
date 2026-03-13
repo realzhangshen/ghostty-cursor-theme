@@ -4,7 +4,10 @@
 #
 # Installation:
 #   1. Copy this file to ~/.config/ghostty/themes/
-#   2. Add `theme = cursor-light` to ~/.config/ghostty/config
+#   2. In ~/.config/ghostty/config, set:
+#        theme = cursor-light
+#      Or pair with cursor-night for automatic light/dark switching:
+#        theme = light:cursor-light,dark:cursor-night
 #   3. Restart Ghostty
 
 # Core colors
@@ -27,10 +30,10 @@ palette = 7=#646258
 
 # ANSI Bright (8-15)
 palette = 8=#6b6a62
-palette = 9=#b04a44
-palette = 10=#3e7530
-palette = 11=#7f6520
-palette = 12=#3668a3
-palette = 13=#8b5ea0
-palette = 14=#357264
-palette = 15=#85837c
+palette = 9=#9e3832
+palette = 10=#2d6622
+palette = 11=#6b5518
+palette = 12=#2c5a94
+palette = 13=#6f4487
+palette = 14=#2a6356
+palette = 15=#706e66
